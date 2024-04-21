@@ -27,7 +27,7 @@ Using your File Manager:
 * Create a New UE Lyra project, call it temp, and open it.
 * Create a plugin called AbilitiesCore, save, click on Registered, and close.
 * Start the LyraBase Application, and under Plugins click on AbilitiesCore. 
-* Right-click and migrate the plugin to LyraBase->Plugins->GameFeatures->AbilitiesCore->Content, and close.
+* Right-click and click on migrate, collapse the items, uncheck Game and ShooterCore, migrate to the plugin folder LyraBase->Plugins->GameFeatures->AbilitiesCore->Content, and close.
 
 Using your File Manager:
 
