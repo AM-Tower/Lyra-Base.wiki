@@ -1,5 +1,7 @@
 # Duplicating a UE5 Plugin
 
+I search 
+
 For my example, I will duplicate the ShootExplore plugin, for its Abilities, which include Inventory.
 
 * Create a new project in the UE Launcher Lyra Starter Game, for this example I will call it LyraBase, and launch it.
@@ -17,6 +19,8 @@ Using your File Manager:
 * Move the Config folder in LyraBase->Plugins->GameFeatures->ShooterExplorer to LyraBase->Plugins->GameFeatures->AbilitiesCore
 * Move all the folders (Exclude file ShooterExplorer.uasset) in LyraBase->Plugins->GameFeatures->ShooterExplorer->Content to LyraBase->Plugins->GameFeatures->AbilitiesCore->Content.
 * Open the ShooterExplorer plugin, right-click on Dependencies->Plugins, and right-click paste them into AbilitiesCore->Dependencies->Plugins.
+* Click on the AbilitiesCore plugin folder, double-click on the AbilitiesCore file, and do the same for ShooterExlorer.
+* In ShooterExlorer under Game Feature->Asset Manager->Primary Assets to Scan, right-click and copy to AbilitiesCore. 
 * Delete the LyraBase->Plugins->GameFeatures->ShooterExplorerfolder.
 * Click on the Plugin AbilitiesCore in the Content Browser in UE, right-click, and click on Fix up Redirectors.
 * Ensure the plugin is working, you might have a few links that are broken.
