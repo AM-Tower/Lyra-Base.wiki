@@ -34,7 +34,7 @@ Using your File Manager:
 Using your File Manager:
 
 1. Delete the plugin folder LyraBase->Plugins->GameFeatures->AbilitiesCore. 
-2. Copy the AbilitiesCore folder from temp to LyraBase->Plugins->GameFeatures, it is the one we migrated.
+2. Copy the AbilitiesCore folder we migrated from temp to LyraBase->Plugins->GameFeatures.
 3. Comment out the code we pasted into LyraBase->Config->DefaultEngine.ini, or delete the line.
 
 ```
@@ -45,6 +45,7 @@ Using your File Manager:
 1. Open the Project.
 2. Click on the Plugin AbilitiesCore in the Content Browser in UE, right-click, and click on Fix up Redirectors.
 3. Make sure the Maps are working.
+4. Delete the Temp project.
 
 You now have a plugin based on ShooterExployer, but this will work on any plugin you want to rename.
 
