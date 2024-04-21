@@ -5,7 +5,7 @@ For my example, I will duplicate the ShootExplore plugin, for its Abilities, whi
 * Create a new project in the UE Launcher Lyra Starter Game, for this example I will call it LyraBase, and launch it.
 * Create a Game Feature Content Only Plugin, for this example, I will call it AbilitiesCore, save all, and click on Registered
 * Uncheck ShooterExplore, this will require a restart, instead close the UE project.
-* Paste the code below at the top of the project LyraBase->Config->DefaultEngine.ini, leave open but save.
+* Paste the code below at the top of the project LyraBase->Config->DefaultEngine.ini, leave it open, and save it.
 
 ```
 [CoreRedirects]
@@ -16,6 +16,7 @@ Using your File Manager:
 
 * Move the Config folder in LyraBase->Plugins->GameFeatures->ShooterExplorer to LyraBase->Plugins->GameFeatures->AbilitiesCore
 * Move all the folders (Exclude file ShooterExplorer.uasset) in LyraBase->Plugins->GameFeatures->ShooterExplorer->Content to LyraBase->Plugins->GameFeatures->AbilitiesCore->Content.
+* Open the ShooterExplorer plugin, right-click on Dependencies->Plugins, and right-click paste them into AbilitiesCore->Dependencies->Plugins.
 * Delete the LyraBase->Plugins->GameFeatures->ShooterExplorerfolder.
 * Ensure the plugin is working, you might have a few links that are broken.
 * Create a New UE Lyra project, call it temp, and open it.
