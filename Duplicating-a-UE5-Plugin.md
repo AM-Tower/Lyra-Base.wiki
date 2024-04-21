@@ -24,10 +24,10 @@ Using your File Manager:
 * Delete the LyraBase->Plugins->GameFeatures->ShooterExplorerfolder.
 * Click on the Plugin AbilitiesCore in the Content Browser in UE, right-click, and click on Fix up Redirectors.
 * Ensure the plugin is working, you might have a few links that are broken.
-* Create a New UE Lyra project, call it temp, and open it.
+* Create a New UE Lyra project, call it Temp, and open it.
 * Create a plugin called AbilitiesCore, save, click on Registered, and close.
 * Start the LyraBase Application, and under Plugins click on AbilitiesCore. 
-* Right-click and click on migrate, collapse the items, uncheck Game and ShooterCore, migrate to the plugin folder LyraBase->Plugins->GameFeatures->AbilitiesCore->Content, and close.
+* Right-click and click on migrate, collapse the items, uncheck Game and ShooterCore, migrate to the plugin folder Temp->Plugins->GameFeatures->AbilitiesCore->Content, and close.
 
 Using your File Manager:
 
