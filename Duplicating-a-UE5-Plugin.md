@@ -16,6 +16,8 @@ For my example, I will duplicate the ShootExplore plugin, for its Abilities, whi
 10. Pick the AbilitiesCore Content folder under Plugins: LyraBase\Plugins\GameFeatures\AbilitiesCore\Content.
 11. Uncheck ShooterExplore, this will require a restart.
 
+![Folders to Migrate](https://github.com/AM-Tower/Lyra-Base/blob/main/images/CD_Plugin_Content.png)
+
 You now have a plugin based on ShooterExployer. 
 
 This will work on any plugin you want to rename.
