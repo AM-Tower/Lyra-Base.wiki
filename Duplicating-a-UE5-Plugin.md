@@ -6,49 +6,20 @@ For my example, I will duplicate the ShootExplore plugin, for its Abilities, whi
 
 1. Create a new project in the UE Launcher Lyra Starter Game, for this example, I will call it LyraBase, and launch it.
 2. Create a Game Feature Content Only Plugin, for this example, I will call it AbilitiesCore, save all, and click on Registered
-3. Open the ShooterExplorer plugin, right-click on Dependencies->Plugins, and right-click paste them into AbilitiesCore->Dependencies->Plugins.
+3. Open the ShooterExplorer plugin, right-click and copy on Dependencies->Plugins, and right-click paste them into AbilitiesCore->Dependencies->Plugins.
 4. Make sure the plugin is in Register, and close it.
 5. Click on the AbilitiesCore plugin folder, double-click on the AbilitiesCore file, and do the same for ShooterExlorer.
 6. In ShooterExlorer under Game Feature->Asset Manager->Primary Assets to Scan, right-click and copy, then paste it to AbilitiesCore, save, and close. 
-7. Uncheck ShooterExplore, this will require a restart, instead close the UE project.
-8. Paste the code below at the top of the project LyraBase->Config->DefaultEngine.ini, save it, and leave it open for later steps.
+7. In ShooterExplorer highlight all the folders, right-click and pick migrate. 
+8. Collapse all the folders from the top.
+9. Uncheck Game, and ShooterCore, and make sure not to pick the ShooterExplorer Data Asset file. 
+10. Pick the AbilitiesCore Content folder under Plugins: LyraBase\Plugins\GameFeatures\AbilitiesCore\Content.
+11. Uncheck ShooterExplore, this will require a restart.
 
-```
-[CoreRedirects]
-+PackageRedirects=(OldName="/ShooterExplorer/", NewName="/AbilitiesCore/", MatchSubstring=true)
-```
+You now have a plugin based on ShooterExployer. 
 
-Using your File Manager:
+This will work on any plugin you want to rename.
 
-1. Move the Config folder in LyraBase->Plugins->GameFeatures->ShooterExplorer to LyraBase->Plugins->GameFeatures->AbilitiesCore
-2. Move all the folders (Exclude file ShooterExplorer.uasset) in LyraBase->Plugins->GameFeatures->ShooterExplorer->Content to LyraBase->Plugins->GameFeatures->AbilitiesCore->Content.
-3. Delete the LyraBase->Plugins->GameFeatures->ShooterExplorerfolder, this folder will cause duplicates.
-4. Click on the Plugin AbilitiesCore in the Content Browser in UE, right-click, and click on Fix up Redirectors.
-5. Ensure the plugin is working, you might have a few broken links if you missed a step above.
-6. Create a New UE Lyra project, call it Temp, and open it.
-7. Create a plugin called AbilitiesCore, save, click on Registered, and close.
-8. Start the LyraBase Application, and under Plugins click on AbilitiesCore. 
-9. Right-click and click on migrate, collapse the items, uncheck Game and ShooterCore. 
-10. Migrate to the plugin folder Temp->Plugins->GameFeatures->AbilitiesCore->Content, overwrite all, and close.
-
-Using your File Manager:
-
-1. Delete the plugin folder LyraBase->Plugins->GameFeatures->AbilitiesCore. 
-2. Copy the AbilitiesCore folder we migrated from temp to LyraBase->Plugins->GameFeatures.
-3. Comment out the code we pasted into LyraBase->Config->DefaultEngine.ini, or delete the line.
-
-```
-[CoreRedirects]
-;+PackageRedirects=(OldName="/ShooterExplorer/", NewName="/AbilitiesCore/", MatchSubstring=true)
-```
-
-1. Open the Project.
-2. Click on the Plugin AbilitiesCore in the Content Browser in UE, right-click, and click on Fix up Redirectors.
-3. Make sure the Maps are working.
-4. Delete the Temp project.
-
-You now have a plugin based on ShooterExployer, but this will work on any plugin you want to rename.
-
-If you have the ShooterExployer plugin folder in the project, you will get a duplicate warning.
+You will get a duplicate warning if you have the ShooterExployer plugin folder in the project.
 
 If the Plugin has Source code, that will all need to be changed by hand.
